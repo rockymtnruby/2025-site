@@ -27,6 +27,9 @@ vendor
 # Mac files
 .DS_Store
 
+# Editor backup files
+*~
+
 # Yarn
 yarn-error.log
 yarn-debug.log*

@@ -1,0 +1,6 @@
+- year: 2023
+  url: https://2023.rockymtnruby.dev
+  enabled: enabled
+- year: 2017
+  url: https://2017.rockymtnruby.dev
+  enabled: false
