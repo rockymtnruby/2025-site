@@ -3,6 +3,20 @@
 @import "jit-refresh.css"; /* triggers frontend rebuilds */
 @import "sessionize.css"; /* Sessionize widget styles (archived) */
 
+/* Offset anchor scroll for speaker deep links so navbar doesn't cover them */
+.sz-speaker[id^="sz-speaker-"] {
+  scroll-margin-top: 110px;
+}
+
+/* Fix speaker name/tagline contrast in keynote section (dark background) */
+.speakers #sessionize.sessionize-wrapper .sz-speaker.sz-speaker--compact .sz-speaker__name,
+.speakers #sessionize.sessionize-wrapper .sz-speaker.sz-speaker--compact .sz-speaker__name a {
+  color: #eee;
+}
+.speakers #sessionize.sessionize-wrapper .sz-speaker.sz-speaker--compact .sz-speaker__tagline {
+  color: rgba(238, 238, 238, 0.6);
+}
+
 /* Set up Tailwind imports */
 @tailwind base;
 @tailwind components;

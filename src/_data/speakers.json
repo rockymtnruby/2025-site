@@ -1,0 +1,173 @@
+{
+  "f98d0302-3709-4ee8-9719-fa7c3b3955bf": {
+    "n": "Brandon Weaver",
+    "tl": "Senior Software Engineer at Amazon OneMedical",
+    "b": "Brandon is a Senior Software Engineer at Amazon's OneMedical focused on enhancing the healthcare provider experience. He's an Amazon AI champion working to define standards and guidance as AI technologies rapidly evolve, and a pragmatist ensuring safer paths to integration.",
+    "p": "/images/sessionize-speakers/5a1a-200o200o2-aBgXUwVA3pVwgVM1CFiXK2.jpg",
+    "sl": [
+      {"u": "https://www.linkedin.com/in/keystonelemur/", "c": "sz-speaker__link--linkedin", "i": "icon-linkedin", "l": "LinkedIn"},
+      {"u": "https://www.dev.to/baweaver", "c": "sz-speaker__link--blog", "i": "icon-blog", "l": "Blog"}
+    ],
+    "s": [{"id": "975164", "t": "We Who Remember Magic"}]
+  },
+  "a03950a1-8dd2-43e1-abb2-fe04d47c36df": {
+    "n": "Drew Bragg",
+    "tl": "Senior Developer @ Podia and Host of the Code and the Coding Coders who Code it podcast",
+    "b": "Drew is a Senior Product Developer at Podia. He is the host of the podcast \"Code and the Coding Coders who Code it\", and a co-organizer of Philly.rb, the Philadelphia Rubyist meetup. When he isn't hunting for weird Ruby syntax, he enjoys playing Ice Hockey, playing board games with his wife and daughter, and trail running with his dog, named Matz of course.",
+    "p": "/images/sessionize-speakers/1f4f-200o200o2-DEx2fmFTLk5yQZ2Fcq43ak.jpg",
+    "sl": [
+      {"u": "https://twitter.com/DRBragg", "c": "sz-speaker__link--twitter", "i": "icon-twitter", "l": "X (Twitter)"},
+      {"u": "https://www.linkedin.com/in/drbragg/", "c": "sz-speaker__link--linkedin", "i": "icon-linkedin", "l": "LinkedIn"},
+      {"u": "https://www.podia.com/", "c": "sz-speaker__link--company_website", "i": "icon-company_website", "l": "Company Website"}
+    ],
+    "s": [{"id": "975754", "t": "Who Wants to be a Ruby Engineer?"}]
+  },
+  "9d8e4854-901b-4543-a59f-351704d472bd": {
+    "n": "André Arko",
+    "tl": "@indirect",
+    "b": "André thinks Ruby is pretty neat. He's been using Ruby since 2003, Rails since 2004, and on the Bundler team since 2009. In 2015, he wrote _The Ruby Way_ (3rd Ed.) and started Ruby Together, a community non-profit. These days, he works at Spinel.coop, the home of flat-rate unlimited access to experts from the core teams of Rails, Stimulus, Hotwire Native, Bundler, RubyGems, and more.",
+    "p": "/images/sessionize-speakers/35a4-200o200o2-SNazstRDqkVuiMBUUEAe3E.jpg",
+    "sl": [
+      {"u": "https://twitter.com/indirect", "c": "sz-speaker__link--twitter", "i": "icon-twitter", "l": "Twitter"},
+      {"u": "https://www.linkedin.com/in/andrearko", "c": "sz-speaker__link--linkedin", "i": "icon-linkedin", "l": "LinkedIn"},
+      {"u": "https://andre.arko.net", "c": "sz-speaker__link--blog", "i": "icon-blog", "l": "Blog"},
+      {"u": "https://spinel.coop", "c": "sz-speaker__link--company_website", "i": "icon-company_website", "l": "Company Website"}
+    ],
+    "s": [{"id": "954709", "t": "Operating Rails: what about after you deploy?"}]
+  },
+  "c3e49384-fa68-4710-8166-049a8b775a1e": {
+    "n": "Christine Seeman",
+    "tl": "Staff Software Engineer at SOFware",
+    "b": "Christine is a lifetime learner from Omaha, NE (in the middle of the USA), where she likes to read too much and eats food that probably took too long to prepare. Professionally she's helping solve problems on the small but mighty team at SOFware. She loves working with Ruby and Rails, and attempting to get all devs to write longer Git commit messages.",
+    "p": "/images/sessionize-speakers/c181-200o200o2-PNw5nBqYPWeFYv4D4JhoJL.jpg",
+    "sl": [
+      {"u": "http://linkedin.com/in/christineinomahacodes", "c": "sz-speaker__link--linkedin", "i": "icon-linkedin", "l": "LinkedIn"},
+      {"u": "https://christine-seeman.com/", "c": "sz-speaker__link--blog", "i": "icon-blog", "l": "Blog"},
+      {"u": "https://sofwarellc.com/", "c": "sz-speaker__link--company_website", "i": "icon-company_website", "l": "Company Website"}
+    ],
+    "s": [{"id": "961844", "t": "Thoughtful AI for the Rubyist"}]
+  },
+  "b6213c7e-a2bb-49c0-ab46-45e4d94ea415": {
+    "n": "Erin Pintozzi",
+    "tl": "Engineering Educator",
+    "b": "I'm longtime Rubyist who's been writing code—and helping others learn to do the same—for nearly a decade. These days, I spend most of my time teaching early-career developers Ruby and Rails. My background spans engineering, project management, and education, but my favorite role is being the person who makes tech feel a little less scary. Whether in the classroom or at a conference, I aim for lessons (and conference talks!) that are practical, engaging, and fun.",
+    "p": "/images/sessionize-speakers/972e-200o200o2-B3E8sQz6DHhWJ6PMkAguaK.jpg",
+    "sl": [
+      {"u": "https://www.linkedin.com/in/erin-pintozzi/", "c": "sz-speaker__link--linkedin", "i": "icon-linkedin", "l": "LinkedIn"},
+      {"u": "https://erinpintozzi.com/", "c": "sz-speaker__link--blog", "i": "icon-blog", "l": "Blog"}
+    ],
+    "s": [{"id": "967422", "t": "Learning to Code Without a Map: Mentorship and Entry Paths in the Post-Bootcamp Era"}]
+  },
+  "7f5adea2-6b5e-402a-855a-67c993adcc51": {
+    "n": "Jeff Cohen",
+    "tl": "Software Engineer and Entrepreneur",
+    "b": "Jeff is a self-taught software engineer going on 30 years now, and a Rubyist since 2006. He runs Purple Workshops, a small software studio in Chicago that build custom software applications in Rails. He also teaches in the Masters Program for Computer Science at the University of Chicago, teaching web development and applied software engineering. He has a particular passion for the learning sciences and helping new developers find solid careers in the software industry.",
+    "p": "/images/sessionize-speakers/55b7-200o200o2-7M5CG4YDXNb3QVCTQec5zM.jpg",
+    "sl": [
+      {"u": "https://www.linkedin.com/in/codeteacher/", "c": "sz-speaker__link--linkedin", "i": "icon-linkedin", "l": "LinkedIn"},
+      {"u": "https://softwareforresearch.com", "c": "sz-speaker__link--company_website", "i": "icon-company_website", "l": "Company Website"}
+    ],
+    "s": [{"id": "950770", "t": "Learning How to Learn: A Framework for Lifelong Rubyists"}]
+  },
+  "2f65bb28-c49d-4663-8a53-8bb8a50659f4": {
+    "n": "Joel Hawksley",
+    "tl": "Staff Engineer at GitHub",
+    "b": "Joel is a staff software engineer at GitHub, working on user interface architecture and strategy.",
+    "p": "/images/sessionize-speakers/77c3-200o200o2-HBQvHkWcun2QZpgLcPHSjA.jpg",
+    "sl": [
+      {"u": "https://hawksley.org/", "c": "sz-speaker__link--blog", "i": "icon-blog", "l": "Blog"},
+      {"u": "https://github.com/", "c": "sz-speaker__link--company_website", "i": "icon-company_website", "l": "Company Website"}
+    ],
+    "s": [{"id": "947795", "t": "Lessons from 5 years of UI architecture at GitHub"}]
+  },
+  "e9f63a98-e321-42fb-bc00-86ee53e2777e": {
+    "n": "Jonathan Woodard",
+    "tl": "Game Designer and Software Engineering Leader",
+    "b": "Jonathan has two published tabletop board games, and has been solo-developing Galactic Impact since 2020.\n\nProfessionally, he led technology at a variety of startups for ten years before going 'big tech' as a Senior Engineering Manager at Atlassian.\n\nFind him and his wife riding their three-year-old around Boulder on a cargo e-bike.",
+    "p": "/images/sessionize-speakers/6b7d-200o200o2-UJUy76QnM8525QTN2vGHpX.jpg",
+    "sl": [
+      {"u": "https://www.linkedin.com/in/woodardj/", "c": "sz-speaker__link--linkedin", "i": "icon-linkedin", "l": "LinkedIn"},
+      {"u": "https://woodar.dj/", "c": "sz-speaker__link--blog", "i": "icon-blog", "l": "Blog"}
+    ],
+    "s": [{"id": "967174", "t": "Ruby on Rails is a Game Engine"}]
+  },
+  "0400b06e-d79a-4f76-9211-0795621275fd": {
+    "n": "Max VelDink",
+    "tl": "Staff Software Engineer @ Shopify",
+    "b": "I am a staff software engineer who has created full-stack web applications for more than a decade. My focus is on combining the best of object-oriented and functional philosophies while meditating on novel architecture approaches, especially for Ruby applications.\n\nTeaching the next generation of Rubyists is incredibly important to me, and I'm currently thinking through modern Ruby courses to replace the Ruby boot camps that have gone out of favor.",
+    "p": "/images/sessionize-speakers/56d7-200o200o2-fjuXkrfswovoyFCmjkxKVe.jpg",
+    "sl": [
+      {"u": "https://www.linkedin.com/in/maxveldink/", "c": "sz-speaker__link--linkedin", "i": "icon-linkedin", "l": "LinkedIn"},
+      {"u": "https://maxveld.ink", "c": "sz-speaker__link--blog", "i": "icon-blog", "l": "Blog"},
+      {"u": "https://maxveld.ink", "c": "sz-speaker__link--company_website", "i": "icon-company_website", "l": "Company Website"}
+    ],
+    "s": [{"id": "965697", "t": "Upgrading Rails: The Non-Technical Parts"}]
+  },
+  "21e11309-1ab0-4196-a1da-716b3cb76037": {
+    "n": "Phillip Campbell",
+    "tl": "People Empowerer at Gusto",
+    "b": "Phillip Campbell is a People Empowerer at Gusto, where he leads two developer productivity teams focused on Rails and background processing. One of his teams maintains the infrastructure behind Sidekiq and Karafka for Gusto, supporting 600+ engineers and millions of async jobs per day. Phillip cares deeply about reliability, developer experience, and building systems that make it hard to do the wrong thing.",
+    "p": "/images/sessionize-speakers/b259-200o200o2-W9nkZryuZVKrqpAHirMrun.png",
+    "sl": [
+      {"u": "https://www.linkedin.com/in/phillc1/", "c": "sz-speaker__link--linkedin", "i": "icon-linkedin", "l": "LinkedIn"},
+      {"u": "https://phillc.com", "c": "sz-speaker__link--blog", "i": "icon-blog", "l": "Blog"}
+    ],
+    "s": [{"id": "974601", "t": "Sidekiq at Gusto: The Parts Where People's Jaw Drops"}]
+  },
+  "1eb581aa-1345-4c55-8c45-1a2b761fd11e": {
+    "n": "Ratnadeep Deshmane",
+    "tl": "Software Craftsman @ BetaCraft Technologies",
+    "b": "I am Ratnadeep aka rtdp, a software craftsman and an entrepreneur, working with Ruby and Ruby on Rails for the past 17 years. I run a Rails consulting company - BetaCraft Technologies. Before starting this company I was working as a digital nomad, in which I changed my location every few weeks, coding Ruby on weekdays and exploring places on weekends. Before that, I was running a startup, building a venture-funded product AppSurfer. Find me to talk about anything related to Ruby/Rails good practices, startups, remote work, travel, or mechanical keyboards.",
+    "p": "/images/sessionize-speakers/0273-200o200o2-ThmWtvfMReFhx8MXvGwZhw.jpg",
+    "sl": [
+      {"u": "https://twitter.com/rtdp", "c": "sz-speaker__link--twitter", "i": "icon-twitter", "l": "X (Twitter)"},
+      {"u": "https://www.linkedin.com/in/ratnadeepdeshmane/", "c": "sz-speaker__link--linkedin", "i": "icon-linkedin", "l": "LinkedIn"},
+      {"u": "https://betacraft.io", "c": "sz-speaker__link--company_website", "i": "icon-company_website", "l": "Company Website"}
+    ],
+    "s": [{"id": "966321", "t": "Reading Rails: A Visual Walkthrough of the Source Code"}]
+  },
+  "9f8c7e78-a25b-4a29-9c11-1ba38fcab45f": {
+    "n": "Scott Werner",
+    "tl": "CEO and co-founder of Sublayer",
+    "b": "Scott is the CEO and co-founder of Sublayer, a Ruby AI agent framework. Previously he was CTO and co-founder of Sayspring (acq'd by Adobe) and an early engineer at Sidetour (acq'd by Groupon). \n\nHe's spent over 10 years working professionally in Ruby and as a software engineer and engineering leader primarily focused on creating highly productive small teams, most recently using that expertise to build the team behind Adobe Podcast.",
+    "p": "/images/sessionize-speakers/a20a-200o200o2-9vux3TwQoqV2sF95AURPg5.png",
+    "sl": [
+      {"u": "https://twitter.com/scottwernerd", "c": "sz-speaker__link--twitter", "i": "icon-twitter", "l": "X (Twitter)"},
+      {"u": "https://www.linkedin.com/in/wernerscott/", "c": "sz-speaker__link--linkedin", "i": "icon-linkedin", "l": "LinkedIn"},
+      {"u": "https://www.sublayer.com/blog", "c": "sz-speaker__link--blog", "i": "icon-blog", "l": "Blog"},
+      {"u": "https://www.sublayer.com", "c": "sz-speaker__link--company_website", "i": "icon-company_website", "l": "Company Website"}
+    ],
+    "s": [{"id": "960525", "t": "We Were Voyagers. We Can Voyage Again!"}]
+  },
+  "ec01f5db-ec63-45fe-bcbc-2766882c4672": {
+    "n": "Sean Collins",
+    "tl": "Independent consultant",
+    "b": "Sean has been building web applications in Ruby for over a decade.",
+    "p": "/images/sessionize-speakers/4781-200o200o2-PM9m1RKu36NYcBrJtumWtX.jpg",
+    "sl": [
+      {"u": "https://seancollins.biz", "c": "sz-speaker__link--company_website", "i": "icon-company_website", "l": "Company Website"}
+    ],
+    "s": [{"id": "968503", "t": "Slicing and Dicing Through Complexity with Hanami"}]
+  },
+  "325e5f87-7f47-4ca0-be01-6104175a2d87": {
+    "n": "Tess Griffin",
+    "tl": "Senior Developer at thoughtbot",
+    "b": "Tess has been a Ruby on Rails developer for 10 years. She lives in Albuquerque, New Mexico with her wife Sage, daughter Ruby, dog Django, cat Merb, and bearded dragon Lizzie.",
+    "p": "/images/sessionize-speakers/14f7-200o200o2-aLjKV2LFRNm6CvGCJbkyY8.jpg",
+    "sl": [
+      {"u": "https://www.linkedin.com/in/tess-griffin/", "c": "sz-speaker__link--linkedin", "i": "icon-linkedin", "l": "LinkedIn"},
+      {"u": "https://thoughtbot.com/", "c": "sz-speaker__link--company_website", "i": "icon-company_website", "l": "Company Website"}
+    ],
+    "s": [{"id": "945228", "t": "Learning Empathy From Pokémon Blue"}]
+  },
+  "68f41ba0-71b0-4150-b611-2841ef30091f": {
+    "n": "Tyler Lemburg",
+    "tl": "Engineering Manager at Ideon",
+    "b": "Engineer, scientist, and all-around good guy, Tyler has been coding in Ruby for 14 years. In his free time, he obsesses over college sports, gets his car ready for track days, and teaches his 3-year-old daughter about garbage collection, AKA picking up her toys.",
+    "p": "/images/sessionize-speakers/6514-200o200o2-72DXFjto2gdmxdXF76v8c8.png",
+    "sl": [
+      {"u": "https://www.linkedin.com/in/tylerlemburg/", "c": "sz-speaker__link--linkedin", "i": "icon-linkedin", "l": "LinkedIn"}
+    ],
+    "s": [{"id": "956029", "t": "The Mutation Game: Cracking the Enigma of Mutation Testing"}]
+  }
+}

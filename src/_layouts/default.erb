@@ -19,5 +19,140 @@
   <%= yield %>
 </main>
 <%= render 'footer', metadata: site.metadata %>
+<div id="sessionize" class="sessionize-wrapper"><div id="sz-modal-container" class="sz-modal-container is-hidden"></div></div>
+<script>
+(function() {
+  // Session data extracted from Sessionize API for archive modal display
+  var SESSION_DATA = <%== site.data.sessions.to_json %>;
+  var SPEAKER_DATA = <%== site.data.speakers.to_json %>;
+
+  function showSpeakerModal(speakerId) {
+    var sp = SPEAKER_DATA[speakerId];
+    if (!sp) return;
+    var linksHtml = sp.sl.map(function(l) {
+      return '<li><a href="' + l.u + '" class="sz-speaker__link ' + l.c + '" title="' + l.l + '">' +
+        '<svg class="sz-speaker__link-icon ' + l.i + '"><use xlink:href="#' + l.i + '"></use></svg>' +
+        '<span class="sz-speaker__link-label">' + l.l + '</span></a></li>';
+    }).join('');
+    var sessionsHtml = sp.s.map(function(s) {
+      return '<li data-sessionid="' + s.id + '"><a href="#" data-sessionid="' + s.id + '">' + s.t + '</a></li>';
+    }).join('');
+    var container = document.getElementById('sz-modal-container');
+    container.innerHTML =
+      '<div class="sz-modal-overlay sz-modal__close-on-click"></div>' +
+      '<div class="sz-modal-container-inner">' +
+        '<div class="sz-modal sz-modal-speaker">' +
+          '<div class="sz-speaker sz-speaker--full">' +
+            '<div class="sz-speaker__photo"><img src="' + sp.p + '" alt="' + sp.n + '"></div>' +
+            '<h3 class="sz-speaker__name">' + sp.n + '</h3>' +
+            '<h4 class="sz-speaker__tagline">' + sp.tl + '</h4>' +
+            (linksHtml ? '<ul class="sz-speaker__links">' + linksHtml + '</ul>' : '') +
+            '<p class="sz-speaker__bio">' + sp.b + '</p>' +
+            (sessionsHtml ? '<ul class="sz-speaker__sessions">' + sessionsHtml + '</ul>' : '') +
+          '</div>' +
+          '<button title="Close" class="sz-modal__close sz-modal__close-on-click">\u2715</button>' +
+        '</div>' +
+      '</div>';
+    container.querySelectorAll('.sz-speaker__sessions [data-sessionid] a').forEach(function(a) {
+      var sid = a.getAttribute('data-sessionid');
+      if (SESSION_DATA[sid]) {
+        a.addEventListener('click', function(e) { e.preventDefault(); showSessionModal(sid); });
+        a.style.cursor = 'pointer';
+      }
+    });
+    container.classList.remove('is-hidden');
+    document.body.style.overflow = 'hidden';
+  }
+
+  // Create and show modal with session details (replicates original Sessionize modal)
+  function showSessionModal(sessionId) {
+    var s = SESSION_DATA[sessionId];
+    if (!s) return;
+    var speakersHtml = s.s.map(function(sp) {
+      if (sp.id && SPEAKER_DATA[sp.id]) {
+        return '<a href="#" data-speakerid="' + sp.id + '">' + sp.n + '</a>';
+      }
+      return sp.n || sp;
+    }).join('</li><li>');
+    var container = document.getElementById('sz-modal-container');
+    container.innerHTML =
+      '<div class="sz-modal-overlay sz-modal__close-on-click"></div>' +
+      '<div class="sz-modal-container-inner">' +
+        '<div class="sz-modal sz-modal-session">' +
+          '<div class="sz-session sz-session--full">' +
+            (s.s.length ? '<ul class="sz-session__speakers"><li>' + speakersHtml + '</li></ul>' : '') +
+            '<h3 class="sz-session__title">' + s.t + '</h3>' +
+            '<p class="sz-session__description">' + s.d + '</p>' +
+            '<div class="sz-session__room">' + s.r + '</div>' +
+            '<div class="sz-session__time">' + s.tm + '</div>' +
+          '</div>' +
+          '<button title="Close" class="sz-modal__close sz-modal__close-on-click">\u2715</button>' +
+        '</div>' +
+      '</div>';
+    container.querySelectorAll('.sz-session__speakers a[data-speakerid]').forEach(function(a) {
+      var sid = a.getAttribute('data-speakerid');
+      a.addEventListener('click', function(e) { e.preventDefault(); showSpeakerModal(sid); });
+      a.style.cursor = 'pointer';
+    });
+    container.classList.remove('is-hidden');
+    document.body.style.overflow = 'hidden';
+  }
+
+  function closeModal() {
+    var container = document.getElementById('sz-modal-container');
+    container.classList.add('is-hidden');
+    container.innerHTML = '';
+    document.body.style.overflow = '';
+  }
+
+  // Close on overlay/button click
+  document.getElementById('sz-modal-container').addEventListener('click', function(e) {
+    if (e.target.classList.contains('sz-modal__close-on-click')) closeModal();
+  });
+
+  // Close on Escape
+  document.addEventListener('keydown', function(e) {
+    if (e.key === 'Escape') closeModal();
+  });
+
+  document.addEventListener('DOMContentLoaded', function() {
+    // Speaker walls (homepage): photo/name links -> open speaker modal
+    document.querySelectorAll('.sz-speaker--compact[data-speakerid] a[href="#"]').forEach(function(a) {
+      var id = a.closest('[data-speakerid]').getAttribute('data-speakerid');
+      a.addEventListener('click', function(e) { e.preventDefault(); showSpeakerModal(id); });
+      a.style.cursor = 'pointer';
+    });
+
+    // Schedule page: session title links -> open session modal
+    document.querySelectorAll('.sz-session[data-sessionid] .sz-session__title a[href="#"]').forEach(function(a) {
+      var sessionId = a.closest('[data-sessionid]').getAttribute('data-sessionid');
+      a.addEventListener('click', function(e) {
+        e.preventDefault();
+        if (SESSION_DATA[sessionId]) showSessionModal(sessionId);
+      });
+      if (SESSION_DATA[sessionId]) a.style.cursor = 'pointer';
+    });
+
+    // Schedule page: speaker name links -> open speaker modal
+    document.querySelectorAll('.sz-session__speakers [data-speakerid] a[href="#"]').forEach(function(a) {
+      var id = a.closest('[data-speakerid]').getAttribute('data-speakerid');
+      a.addEventListener('click', function(e) { e.preventDefault(); showSpeakerModal(id); });
+      a.style.cursor = 'pointer';
+    });
+
+    // Speakers page: session title links -> open session modal
+    document.querySelectorAll('.sz-speaker__sessions [data-sessionid] a[href="#"]').forEach(function(a) {
+      var sessionId = a.closest('[data-sessionid]').getAttribute('data-sessionid');
+      if (SESSION_DATA[sessionId]) {
+        a.addEventListener('click', function(e) {
+          e.preventDefault();
+          showSessionModal(sessionId);
+        });
+        a.style.cursor = 'pointer';
+      }
+    });
+  });
+})();
+</script>
 </body>
 </html>
